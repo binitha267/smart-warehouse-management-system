@@ -1,7 +1,5 @@
 # Smart Warehouse Inventory Management System
 
-# Smart Warehouse Inventory Management System
-
 A full-stack warehouse and inventory management platform built with **React, TypeScript, Node.js, PostgreSQL, Redis, Docker, and Microservices Architecture**.
 
 ---
@@ -94,8 +92,6 @@ Or register a new account via Sign Up.
 ### Reports
 ![Reports](reports.png)
 
-### User Management
-![Users](users.png)
 
 ---
 
