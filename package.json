@@ -1,0 +1,13 @@
+{
+  "name": "smart-warehouse-inventory-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root convenience scripts. Each service also has its own package.json.",
+  "scripts": {
+    "install:all": "npm install --prefix inventory-service && npm install --prefix order-service && npm install --prefix notification-service && npm install --prefix frontend",
+    "dev": "concurrently -n inventory,order,notify,frontend -c blue,green,yellow,magenta \"npm run dev --prefix inventory-service\" \"npm run dev --prefix order-service\" \"npm run dev --prefix notification-service\" \"npm run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

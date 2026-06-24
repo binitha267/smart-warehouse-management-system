@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hazard-stripe {
+  background-image: repeating-linear-gradient(
+    45deg,
+    #f5a623 0px,
+    #f5a623 12px,
+    #0b1220 12px,
+    #0b1220 24px
+  );
+}

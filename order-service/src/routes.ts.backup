@@ -1,0 +1,37 @@
+import { Router } from 'express';
+import * as orders from './order.service';
+
+export const router = Router();
+
+router.post('/orders', async (req, res, next) => {
+  try {
+    const { customerName, items } = req.body;
+    res.status(201).json(await orders.createOrder(customerName, items));
+  } catch (e) {
+    next(e);
+  }
+});
+
+router.get('/orders', async (_req, res, next) => {
+  try {
+    res.json(await orders.listOrders());
+  } catch (e) {
+    next(e);
+  }
+});
+
+router.get('/orders/:id', async (req, res, next) => {
+  try {
+    res.json(await orders.getOrderById(Number(req.params.id)));
+  } catch (e) {
+    next(e);
+  }
+});
+
+router.get('/analytics', async (_req, res, next) => {
+  try {
+    res.json(await orders.getOrderAnalytics());
+  } catch (e) {
+    next(e);
+  }
+});
