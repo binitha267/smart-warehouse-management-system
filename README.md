@@ -1,9 +1,28 @@
 # Smart Warehouse Inventory Management System
 
-A microservices-flavored inventory/order system covering: multi-warehouse
-inventory, stock transfers, order processing, low-stock alerts, an analytics
-dashboard, concurrency control (transactions, row locks, optimistic locking),
-Redis caching, and BullMQ background jobs.
+# Smart Warehouse Inventory Management System
+
+A full-stack warehouse and inventory management platform built with **React, TypeScript, Node.js, PostgreSQL, Redis, Docker, and Microservices Architecture**.
+
+---
+
+## 🚀 Features
+
+- Multi-warehouse inventory management
+- Stock transfers between warehouses
+- Order creation and processing
+- User authentication (login/register)
+- Role-based access control (OWNER / MANAGER / STAFF / CUSTOMER)
+- User management dashboard (OWNER only)
+- Inventory analytics dashboard
+- Revenue & order analytics
+- Low-stock alerts system
+- Redis caching for performance optimization
+- BullMQ background job processing
+- Concurrency control (pessimistic + optimistic locking)
+- Dockerized microservices setup
+
+---
 
 ## Architecture
 
@@ -39,6 +58,93 @@ Redis caching, and BullMQ background jobs.
               ▼
         PostgreSQL (single instance, shared in this demo — see note below)
 ```
+
+---
+
+## 👤 Demo Accounts
+
+You can log in using:
+
+**Owner**
+owner@warehouse.com
+
+**Manager**
+manager@warehouse.com
+
+Or register a new account via Sign Up.
+
+---
+
+## 📸 Screenshots
+
+> Replace filenames if yours differ
+
+### Login Page
+![Login](login.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Inventory
+![Inventory](inventory.png)
+
+### Orders
+![Orders](orders.png)
+
+### Reports
+![Reports](reports.png)
+
+### User Management
+![Users](users.png)
+
+---
+
+## 🧠 What I Learned
+
+- Microservices architecture design
+- PostgreSQL transactions and row-level locking
+- Optimistic concurrency control
+- Redis caching strategies
+- BullMQ job queues
+- REST API design best practices
+- Full-stack TypeScript development
+- Docker container orchestration
+
+---
+
+## ⚙️ Tech Stack
+
+**Frontend**
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Vite
+
+**Backend**
+- Node.js
+- Express
+- TypeScript
+
+**Database**
+- PostgreSQL
+
+**Cache & Queue**
+- Redis
+- BullMQ
+
+**DevOps**
+- Docker
+- Docker Compose
+
+---
+
+## 📦 Setup Instructions
+
+### Option A (Docker - Recommended)
+
+```bash
+docker compose up --build
 
 **Note on data ownership:** in a "real" microservices deployment each service
 would own its own database. Here all services share one Postgres instance to
